@@ -1,0 +1,38 @@
+================================================================================
+  PICKLEBALL ROUND ROBIN — QUICK START
+================================================================================
+
+BEST FOR YOUR CLUB: USE IT AS A WEBSITE
+---------------------------------------
+Put the app online once (about 20 minutes). Then on ANY phone, tablet, or
+laptop, open the link in a browser — no Node.js, no install.
+
+    Read:  DEPLOY-ONLINE.txt   (in this same folder)
+
+That file explains how to get a link like:
+    https://your-club.vercel.app
+
+
+AT THE COURT EACH WEEK
+----------------------
+1. Open your website link (bookmark it on your phone).
+2. Turn ON the switch for each player who showed up.
+3. Begin Session → pick number of courts.
+4. Generate First Round.
+5. When games end → tap Team 1 won / Team 2 won on each court.
+6. Generate Next Round.
+
+
+MOVING ROSTER TO ANOTHER DEVICE
+-------------------------------
+On computer: Player Roster → Save backup file
+On phone:    Player Roster → Restore backup file
+
+
+TEST ON YOUR PC ONLY (optional)
+-------------------------------
+Documents → pickleball-round-robin → double-click START-APP.bat
+Browser → localhost:3000
+(Keep the black window open.)
+
+================================================================================

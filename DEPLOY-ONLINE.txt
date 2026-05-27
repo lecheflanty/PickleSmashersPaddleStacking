@@ -1,0 +1,83 @@
+================================================================================
+  PUT YOUR APP ON THE INTERNET (use on phone/tablet — no Node.js needed)
+================================================================================
+
+Once online, you get a normal website link like:
+    https://your-club-name.vercel.app
+
+Anyone can open that link in a browser. No install, no Cursor, no Node.js
+on phones or laptops.
+
+
+WHAT YOU NEED (one-time, ~20 minutes)
+--------------------------------------
+1. A free GitHub account  →  https://github.com/signup
+2. A free Vercel account  →  https://vercel.com/signup
+   (You can sign up with the same email you use for GitHub.)
+
+
+STEP 1 — Put the app on GitHub
+-------------------------------
+1. Log in to GitHub in your browser.
+2. Click the green "New" button (new repository).
+3. Name it:  pickleball-round-robin
+4. Leave everything else default → click "Create repository".
+5. On the new page, click "uploading an existing file".
+6. Open File Explorer on your PC:
+      Documents  →  pickleball-round-robin
+7. Select ALL files and folders INSIDE that folder EXCEPT:
+      - node_modules   (if you see it — skip this folder, it is huge)
+      - .next          (if you see it — skip)
+      - out            (if you see it — skip)
+8. Drag the rest into the GitHub upload area.
+   MUST include:  src folder, package.json, package-lock.json
+9. Scroll down → "Commit changes".
+
+If Vercel build fails, read VERCEL-FIX.txt in the same folder.
+
+(If upload is slow, zip the folder first, upload the zip, or ask a tech friend
+ to help with this one step.)
+
+
+STEP 2 — Connect Vercel (makes it a live website)
+-------------------------------------------------
+1. Go to https://vercel.com and log in.
+2. Click "Add New…" → "Project".
+3. Click "Import" next to your pickleball-round-robin repository.
+4. On the settings screen, leave everything as default.
+5. Click "Deploy".
+6. Wait 2–3 minutes until it says "Congratulations".
+7. Click the link shown (your live website!). Copy and bookmark it.
+
+
+STEP 3 — Use at the court
+-------------------------
+1. On any phone/tablet/laptop, open Chrome or Safari.
+2. Go to your Vercel link (the one you bookmarked).
+3. Optional: "Add to Home Screen" on iPhone/Android for an app-like icon.
+
+IMPORTANT ABOUT DATA
+--------------------
+- Each device/browser saves its own roster (like a saved note on that phone).
+- To copy your roster to another device: use "Save backup file" on laptop,
+  then "Restore backup file" on the phone (in the Player Roster section).
+
+
+UPDATING THE APP LATER
+----------------------
+If you change files on GitHub (upload new versions), Vercel rebuilds
+automatically. Same link keeps working.
+
+
+STILL WANT TO TEST ON YOUR PC ONLY?
+-----------------------------------
+Double-click START-APP.bat and open localhost:3000 — that is for testing
+on one computer only, not for sharing with the club.
+
+
+NEED HELP?
+----------
+Ask someone tech-savvy to do Step 1–2 once. After that, you only need
+the website link.
+
+================================================================================

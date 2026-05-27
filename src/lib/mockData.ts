@@ -1,0 +1,88 @@
+import type { Player } from "./types";
+
+export const MOCK_PLAYERS: Player[] = [
+  {
+    id: "p1",
+    name: "Alex Rivera",
+    skill: "intermediate",
+    gender: "male",
+    checkedIn: true,
+  },
+  {
+    id: "p2",
+    name: "Jordan Kim",
+    skill: "advanced",
+    gender: "female",
+    checkedIn: true,
+  },
+  {
+    id: "p3",
+    name: "Sam Patel",
+    skill: "beginner",
+    gender: "male",
+    checkedIn: true,
+  },
+  {
+    id: "p4",
+    name: "Taylor Brooks",
+    skill: "intermediate",
+    gender: "female",
+    checkedIn: true,
+  },
+  {
+    id: "p5",
+    name: "Morgan Lee",
+    skill: "advanced",
+    gender: "male",
+    checkedIn: true,
+  },
+  {
+    id: "p6",
+    name: "Casey Nguyen",
+    skill: "beginner",
+    gender: "female",
+    checkedIn: true,
+  },
+  {
+    id: "p7",
+    name: "Riley Chen",
+    skill: "intermediate",
+    gender: "male",
+    checkedIn: true,
+  },
+  {
+    id: "p8",
+    name: "Jamie Foster",
+    skill: "advanced",
+    gender: "female",
+    checkedIn: true,
+  },
+  {
+    id: "p9",
+    name: "Drew Martinez",
+    skill: "beginner",
+    gender: "male",
+    checkedIn: false,
+  },
+  {
+    id: "p10",
+    name: "Quinn Adams",
+    skill: "intermediate",
+    gender: "female",
+    checkedIn: false,
+  },
+  {
+    id: "p11",
+    name: "Avery Wilson",
+    skill: "advanced",
+    gender: "male",
+    checkedIn: true,
+  },
+  {
+    id: "p12",
+    name: "Blake Turner",
+    skill: "intermediate",
+    gender: "female",
+    checkedIn: true,
+  },
+];

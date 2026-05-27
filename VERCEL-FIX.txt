@@ -1,0 +1,64 @@
+================================================================================
+  VERCEL BUILD FAILED? — FIX CHECKLIST
+================================================================================
+
+If you see:  Command "npm run build" exited with 1
+
+Do these steps IN ORDER:
+
+
+STEP A — Make sure GitHub has ALL the app files
+------------------------------------------------
+Your GitHub repo must include these folders/files (not just some):
+
+  package.json
+  package-lock.json     ← IMPORTANT (lock file)
+  next.config.ts
+  tsconfig.json
+  tailwind.config.ts
+  postcss.config.mjs
+  next-env.d.ts
+  .eslintrc.json
+  vercel.json
+  public/               (folder)
+  src/                  (folder — the whole app code lives here)
+
+Do NOT upload:  node_modules   or   .next   (huge, not needed)
+
+Easiest fix: delete the repo on GitHub and re-upload the entire
+pickleball-round-robin folder from Documents (except node_modules).
+
+
+STEP B — Redeploy on Vercel
+----------------------------
+1. Go to vercel.com → your project
+2. Click "Deployments"
+3. Click the three dots on the latest failed deploy → "Redeploy"
+   OR push/upload the fixed files to GitHub (Vercel rebuilds automatically)
+
+
+STEP C — Vercel project settings (if still failing)
+----------------------------------------------------
+In Vercel → Project → Settings → General:
+
+  Framework Preset:     Other
+  Build Command:        npm run build
+  Output Directory:     out
+  Install Command:      npm install
+  Node.js Version:      20.x
+
+Save, then Redeploy.
+
+
+STEP D — Read the real error (helps support)
+---------------------------------------------
+1. Vercel → Deployments → click the failed red deployment
+2. Click "Building" or "View build logs"
+3. Scroll to the RED lines near the bottom — that says what broke
+
+Common messages:
+  - "Cannot find module" → files missing from GitHub (Step A)
+  - "Type error" → tell your helper; code issue
+  - "eslint" → should be fixed now; redeploy
+
+================================================================================
